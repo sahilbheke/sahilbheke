@@ -1,6 +1,6 @@
 [![MasterHead](https://www.arkasoftwares.com/blog/wp-content/uploads/2021/01/header_banner-2.jpg)](https://rishavchanda.io)
 <h1 align="center">Hi 👋, I'm Sahil Bheke</h1>
-<h3 align="center">A passionate Java Full Stack developer from India</h3>
+<h3 align="center">A cusious Software Engineer from India</h3>
 
 <img align="right" alt="Coding" width="400" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExajZrejhtMnJrcmpnbWoxamVrbGhpd2cxZGt6MHBkeTE0aTA0czloYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif">
 
@@ -8,13 +8,13 @@
 
 <p align="left"> <a href="https://twitter.com/sahibheke" target="blank"><img src="https://img.shields.io/twitter/follow/sahibheke?logo=twitter&style=for-the-badge" alt="sahibheke" /></a> </p>
 
-- 🔭 I’m currently working on **Java Full Stack Web Application**
+- 🔭 I’m currently working in **Josh Software Pvt. Ltd.**
 
-- 🌱 I’m currently learning **React and JavaScript**
+- 🌱 I’m currently learning **Devops and GO lang**
 
-- 👯 I’m looking to collaborate on **Java projects**
+- 👯 I’m looking to collaborate on **Devops and Golang projects**
 
-- 📫 How to reach me **bheke01@gmail.com**
+- 📫 How to reach me **sahilrbheke@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
