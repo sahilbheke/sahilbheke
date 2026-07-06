@@ -1,6 +1,6 @@
 [![MasterHead](https://www.arkasoftwares.com/blog/wp-content/uploads/2021/01/header_banner-2.jpg)](https://rishavchanda.io)
 <h1 align="center">Hi 👋, I'm Sahil Bheke</h1>
-<h3 align="center">A cusious Software Engineer from India</h3>
+<h3 align="center">A curious Software Engineer from India</h3>
 
 <img align="right" alt="Coding" width="400" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExajZrejhtMnJrcmpnbWoxamVrbGhpd2cxZGt6MHBkeTE0aTA0czloYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif">
 
