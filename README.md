@@ -10,9 +10,9 @@
 
 - 🔭 I’m currently working in **Josh Software Pvt. Ltd.**
 
-- 🌱 I’m currently learning **Devops and GO lang**
+- 🌱 I’m currently working on **GenAI, RAG, Agentic AI, Python and DevOps**
 
-- 👯 I’m looking to collaborate on **Devops and Golang projects**
+- 👯 I’m looking to collaborate on **GenAI, RAG, Python and Devops projects**
 
 - 📫 How to reach me **sahilrbheke@gmail.com**
 
